@@ -4,9 +4,9 @@ slug: "foods-for-stronger-hair-and-nails"
 excerpt: "Protein, iron, zinc and healthy fats matter more than most beauty supplements."
 category: "beauty-wellness"
 date: "2026-12-13"
-coverImage: "/images/nj/foods-for-stronger-hair-and-nails.jpg"
+coverImage: "/images/nj/foods-for-stronger-hair-and-nails-nuts.jpg"
 featured: false
-imageCredit: "Illustrative photo: Alabama Extension / Wikimedia Commons (CC0)"
+imageCredit: "Illustrative photo: Towfiqu barbhuiya / Pexels"
 ---
 
 Brittle nails and dull hair are common complaints in winter. Dry air plays a part, but so can diet.
