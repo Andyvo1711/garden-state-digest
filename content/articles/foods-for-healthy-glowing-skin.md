@@ -4,9 +4,9 @@ slug: "foods-for-healthy-glowing-skin"
 excerpt: "Vitamin C fruits, orange vegetables, omega-3 fish and plenty of water help support skin from the inside."
 category: "beauty-wellness"
 date: "2026-11-20"
-coverImage: "/images/nj/foods-for-healthy-glowing-skin.jpg"
+coverImage: "/images/nj/foods-for-healthy-glowing-skin-citrus.jpg"
 featured: false
-imageCredit: "Illustrative photo: dnm / Wikimedia Commons (CC BY-SA 3.0)"
+imageCredit: "Illustrative photo: Roman Odintsov / Pexels"
 ---
 
 Good skin care does not end with creams. The nutrients you eat give your body the materials it needs to build and repair skin.
