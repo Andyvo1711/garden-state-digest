@@ -4,9 +4,9 @@ slug: "healthy-holiday-eating-without-stress"
 excerpt: "Simple strategies for parties and family dinners that keep food enjoyable and digestion comfortable."
 category: "beauty-wellness"
 date: "2026-12-08"
-coverImage: "/images/nj/healthy-holiday-eating-without-stress.jpg"
+coverImage: "/images/nj/healthy-holiday-eating-without-stress-feast.jpg"
 featured: false
-imageCredit: "Illustrative photo: Famartin / Wikimedia Commons (CC BY-SA 4.0)"
+imageCredit: "Illustrative photo: Karola G (Kaboompics) / Pexels"
 ---
 
 December brings office parties, cookie swaps and long family dinners. Enjoying them does not mean abandoning healthy habits, and it certainly does not call for guilt.
