@@ -4,9 +4,9 @@ slug: "diabetes-friendly-foods-blood-sugar-guide"
 excerpt: "Non-starchy vegetables, beans, whole grains and healthy fats form the base of a diabetes-friendly plate."
 category: "beauty-wellness"
 date: "2026-11-12"
-coverImage: "/images/nj/diabetes-friendly-foods-blood-sugar-guide.jpg"
+coverImage: "/images/nj/diabetes-friendly-foods-blood-sugar-guide-breakfast.jpg"
 featured: false
-imageCredit: "Illustrative photo: Whoisjohngalt / Wikimedia Commons (CC BY-SA 4.0)"
+imageCredit: "Illustrative photo: Polina Tankilevitch / Pexels"
 ---
 
 November is National Diabetes Month, a useful time to rethink everyday meals. Living with diabetes or prediabetes does not require special or expensive food. It mostly calls for balance, portions and consistency.
