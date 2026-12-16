@@ -4,9 +4,9 @@ slug: "walking-for-winter-wellness-new-jersey"
 excerpt: "Brisk walking supports heart health, mood and sleep, and needs little more than good shoes and layers."
 category: "beauty-wellness"
 date: "2026-11-29"
-coverImage: "/images/nj/walking-for-winter-wellness-new-jersey.jpg"
+coverImage: "/images/nj/walking-for-winter-wellness-new-jersey-path.jpg"
 featured: false
-imageCredit: "Photo: Famartin / Wikimedia Commons (CC BY-SA 4.0)"
+imageCredit: "Illustrative photo: Anderson Wei / Pexels"
 ---
 
 As daylight shrinks, exercise routines often slip. Walking is one of the simplest ways to keep moving, with no membership or special equipment required.
