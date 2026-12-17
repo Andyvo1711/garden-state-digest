@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-adds-a-digital-revenue-tool-to-the-nail-salon-counte
 excerpt: "Beyond easy checkout, a digital gift card equips nail salons to collect cash sooner, strengthen customer loyalty and bring new guests through the door."
 category: "finance-economy"
 date: "2026-11-23"
-coverImage: "/images/go-nails-e-gift-card-b2b.jpg"
+coverImage: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 imageCredit: ""
 ---
