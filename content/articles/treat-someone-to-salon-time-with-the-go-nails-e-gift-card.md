@@ -15,6 +15,8 @@ Something tailored but not too narrow, enjoyable yet useful, is often what a har
 
 The Go Nails E-Gift Card, made for nail salons, is a digital way to give exactly that.
 
+For anyone who likes to be prepared, June is not too soon to think about holiday surprises.
+
 ## Small Ritual, Real Comfort
 
 Regular days feel lighter after a manicure, a pedicure or another favorite bit of pampering.
