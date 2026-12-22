@@ -3,7 +3,7 @@ title: "Treat Someone to Salon Time With the Go Nails E-Gift Card"
 slug: "treat-someone-to-salon-time-with-the-go-nails-e-gift-card"
 excerpt: "Salon time for beauty and self-care can be the thoughtful answer when a present is difficult to choose."
 category: "finance-economy"
-date: "2026-12-17"
+date: "2026-06-12"
 coverImage: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 imageCredit: ""
